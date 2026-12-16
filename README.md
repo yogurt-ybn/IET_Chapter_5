@@ -2,7 +2,13 @@
 
 The chapter uses AirSim to show how conventional and learning-based quadrotor controllers turn a reference trajectory into thrust and body moments. A shared motor allocator applies the commands, and the simulator logs the resulting motion.
 
-## Section 5.4.6 · Learning a flight model or a tracking policy
+## Sections 5.3.7 and 5.4.5 · Paired flight experiments
+
+The [December case studies](assets/case_study_redesign_20261216/README.md) include seven comparisons, 70 flight records and print-ready figures. The [report](assets/case_study_redesign_20261216/REPORT.md) retains missed tracking thresholds, solver fallbacks and two aborted flights. On the windy course the frozen GP reduced tracking RMS from 3.97 to 1.34 cm. The randomised PPO variant performed worse in the side wind. The tilt filter kept the aircraft within 30 degrees at a substantial tracking cost.
+
+![Measured tilt, pitch moment, intervention and position error](assets/case_study_redesign_20261216/figures/Figure_5_26.png)
+
+## Earlier experiments · Learning a flight model or a tracking policy
 
 The model-learning example fits a predictor to nine flights and uses it inside MPC. The policy-learning example uses augmented random search (ARS) to tune 12 feedback gains in a tracking policy with geometric feedforward. The frozen controllers then fly two courses in AirSim, including a held-out course from the same trajectory family.
 

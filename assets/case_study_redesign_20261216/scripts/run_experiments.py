@@ -64,6 +64,7 @@ def collect():
 
 def wind():
     from wind import fit
+
     from iet_ch5.learning.gp import sha256
 
     fit(args.output)
@@ -80,8 +81,9 @@ def wind():
 
 def rl():
     from deploy import Actor
-    from iet_ch5.learning.gp import sha256
     from policy import SEEDS
+
+    from iet_ch5.learning.gp import sha256
 
     for seed in SEEDS:
         for mode in ("calm", "crosswind", "limit"):
@@ -111,8 +113,9 @@ def rl():
 
 def backup():
     from deploy import Actor
-    from iet_ch5.learning.gp import sha256
     from policy import SEEDS
+
+    from iet_ch5.learning.gp import sha256
 
     for seed in SEEDS:
         path = args.output / f"actor_1_{seed}.npz"
@@ -127,6 +130,47 @@ def backup():
             "preview_s": 0.22,
         }
         fly(f"ii3_limit_2_{seed}", "ppo", cfg, task("agile_course"), lambda _, c: Actor(c), seed)
+
+
+def prime(altitude):
+    """Install the correct starting altitude before getDynamicsParameters samples density."""
+    import numpy as np
+
+    from iet_ch5.allocation import Allocator
+    from iet_ch5.simulation import create_backend
+    from iet_ch5.types import WrenchCommand
+
+    b = create_backend(read(args.local_config), exclusive=True)
+    try:
+        b.initialize([0.0, 0.0, float(altitude)])
+        p = b.parameters
+        hover = Allocator(p).allocate(WrenchCommand(p.mass * p.gravity, np.zeros(3)))
+        for _ in range(8):
+            b.step(hover.pwm, 0.012)
+    finally:
+        b.stop()
+        b.close()
+
+
+def matched():
+    prime(2)
+    rt = dict(
+        read("configs/tasks.json"),
+        duration=8.0,
+        transfer_onset=1.0,
+        transfer_duration=2.6,
+        transfer_displacement=[2.0, 0.0, 0.0],
+    )
+    fly("i1_pid_matched", "pid", C["pid"], rt, label="hover_transfer")
+    fly(
+        "i3_high_matched",
+        "dob",
+        dict(C["dob"], bandwidth_rad_s=30.0),
+        read("configs/tasks.json"),
+        label="disturbance",
+    )
+    prime(3)
+    fly("i2_slow_pid_matched", "pid", C["pid"], task("agile_course", stretch=1.9))
 
 
 def classic():
@@ -181,6 +225,7 @@ def repeat_archive():
                 self.state_bound.reshape(-1, 5)[:, :3] = np.inf
 
     for r in range(2):
+        prime(3)
         for m in ("pid", "lqr", "geometric", "mpc", "nmpc"):
             name = ("i2_fast_" if m in ("pid", "lqr", "geometric") else "i4b_") + m
             fly(f"{name}_{r}", m, C[m], task("agile_course"))
@@ -192,6 +237,7 @@ def repeat_archive():
             evaluation_speed_limit=0.6,
             evaluation_tilt_limit=0.3,
         )
+        prime(2)
         for name in ("on", "off"):
             c = dict(
                 C["mpc"],
@@ -211,9 +257,36 @@ def repeat_archive():
         )
 
 
+def full():
+    import sys
+
+    sys.path.insert(0, "examples/learning_comparison")
+    from controllers import IdentifiedMPC
+    from wide_control import WideMPC
+
+    prime(3)
+    old = Path("results/examples/learning_comparison/model.npz")
+    wide = Path("results/examples/learning_retrained")
+    for route in ("agile_course", "heldout_turn"):
+        rt = task(
+            route
+            if route == "agile_course"
+            else "examples/learning_comparison/routes/heldout_turn.json"
+        )
+        for key, cls, model in [
+            ("old_mpc", IdentifiedMPC, old),
+            ("wide_linear_same_mpc", IdentifiedMPC, wide / "linear.npz"),
+            ("wide_linear_preview", WideMPC, wide / "linear.npz"),
+            ("wide_nonlinear", WideMPC, wide / "nonlinear.npz"),
+        ]:
+            fly(route + "-" + key, key, dict(model=str(model)), rt, lambda _, c: cls(c))
+
+
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("stage", choices=["collect", "wind", "rl", "classic", "repeat_archive"])
+    p.add_argument(
+        "stage", choices=["collect", "wind", "rl", "classic", "matched", "repeat_archive", "full"]
+    )
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--local-config", default=".local/environment.json")
     p.add_argument("--exclusive-simulator", required=True, action="store_true")

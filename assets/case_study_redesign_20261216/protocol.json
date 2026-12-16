@@ -1,4 +1,9 @@
 {
+  "primary_replacements": {
+    "i1_pid": "i1_pid_matched",
+    "i2_slow_pid_0": "i2_slow_pid_matched",
+    "i3_high": "i3_high_matched"
+  },
   "platform": "Blocks / SimpleFlight, direct PWM, paused physics truth NWU/FLU",
   "flights": {
     "i1_base": {
@@ -1071,6 +1076,3023 @@
         "constraint_violation_duration_s": 0.24000511999999996
       },
       "packed": "fe60457bce7b977b985e1ceeab18e85c24d564c7edfee0ba64a5bbc3a5157fc2"
+    },
+    "i1_pid_matched": {
+      "run_id": "i1_pid_matched",
+      "method": "pid",
+      "seed": 0,
+      "controller": {
+        "outer_period": 0.036,
+        "position_kp": [
+          0.9,
+          0.9,
+          1.1
+        ],
+        "velocity_kp": [
+          2.5,
+          2.5,
+          3.0
+        ],
+        "velocity_ki": [
+          0.12,
+          0.12,
+          0.2
+        ],
+        "velocity_limit": 2.0,
+        "velocity_integral_limit": 1.0,
+        "acceleration_limit": 2.5,
+        "attitude_kp": [
+          7.0,
+          7.0,
+          5.0
+        ],
+        "rate_kp": [
+          18.0,
+          18.0,
+          12.0
+        ],
+        "rate_ki": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "rate_limit": 2.0,
+        "rate_integral_limit": 0.5,
+        "rate_filter_tc": 0.008
+      },
+      "task": {
+        "control_period": 0.012,
+        "initial_position": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "duration": 8.0,
+        "transfer_onset": 1.0,
+        "transfer_duration": 2.6,
+        "transfer_displacement": [
+          2.0,
+          0.0,
+          0.0
+        ],
+        "circle_onset": 2.0,
+        "circle_duration": 14.0,
+        "circle_radius": 0.5,
+        "circle_total_duration": 20.0,
+        "disturbance_onset": 7.0,
+        "disturbance_duration": 2.0,
+        "settle_tolerance": 0.1,
+        "settle_dwell": 1.0,
+        "abort_position_error": 3.0,
+        "abort_tilt_rad": 0.7,
+        "abort_speed": 4.0,
+        "hold_acceptance_rms_m": 0.1,
+        "wind_velocity_nwu_m_s": [
+          8.0,
+          -4.0,
+          0.0
+        ],
+        "controller_mass_factor": 1.1,
+        "controller_inertia_factor": 1.15,
+        "feedback": {
+          "delay_s": 0.024,
+          "noise_period": 0.012,
+          "position_std_m": 0.005,
+          "velocity_std_m_s": 0.01,
+          "attitude_std_rad": 0.001,
+          "rate_std_rad_s": 0.002
+        }
+      },
+      "software": {
+        "commit": "5a4db969899762e89a7b5e80f90c4eb6d29c9c1b",
+        "dirty": true,
+        "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "parameters": {
+        "mass": 1.0,
+        "J": [
+          [
+            0.006721187382936478,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.008040687069296837,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.014278875663876534
+          ]
+        ],
+        "gravity": 9.806650161743164,
+        "rotor_positions": [
+          [
+            0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ]
+        ],
+        "rotor_normals": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "rotor_directions": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "max_thrust": 4.179445266723633,
+        "max_torque": 0.05556217208504677,
+        "density_ratio": 0.9878649465530241,
+        "motor_time_constant": 0.004999999888241291,
+        "physics_dt": 0.003000064
+      },
+      "initial": {
+        "p": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "v": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "R": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "omega": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "timestamp_ns": 1797400067321951232,
+        "provenance": "AirSim paused direct ground truth at last physics timestamp"
+      },
+      "config_sha256": "14d2793f6338f0e984fa186e340be0dad63608f8bf7fa75183606685c29a73fd",
+      "source_hashes": {
+        "metadata.json": "c5c6efa35d709aaf64089739f4576fb73754b86190489571f6c8a8b8de68d593",
+        "log.jsonl": "f2304b1d2c39eeb4f1e62830b5c69ee85b4ee820146462ab13b72604fd0346f3",
+        "physics.jsonl": "425b67352da6c539edd74f122103d4e4f93b077d6184945c07b1fdb5c39557ac",
+        "result.json": "fd7d467bb724a6558ceb0d8836ee15dc0750e2638a1bc125f631e0aa2b215d6c"
+      },
+      "solver": null,
+      "airsim": {
+        "upstream_commit": "13448700ec2b36d6aad7a4e0909bc9daf9d3d931",
+        "hashes": {
+          "AirLib/include/vehicles/multirotor/MultiRotorPhysicsBody.hpp": "57d1d44a4cc2fdf72c8cbbde2b295f9df52e91acdafc866806f7ebd96a3cf717",
+          "AirLib/include/vehicles/multirotor/api/MultirotorApiBase.hpp": "b41dbd10d8a473b57864b4881e2bbcaebbb399549f388d484f5da2182d63f027",
+          "AirLib/include/vehicles/multirotor/RotorActuator.hpp": "b6d6bab99aa48fa81d33707b20e3bdc7ad9b3d713dc9bdb3966f980f6c9057f6",
+          "AirLib/include/physics/FastPhysicsEngine.hpp": "7ea47deb57bf8d928e893c605131077bf276d67532ecd1b2ccfc5386f3be092d",
+          "Unreal/Environments/Blocks/Plugins/AirSim/Binaries/Linux/libUE4Editor-AirSim.so": "88c360b81842ab5547eecebbe5a1816e89bb254e8ebff94e2b479bbfd7b17030",
+          "preexisting_diff_sha256": "ecd04edc482b544a96f7f5760839a7b4ff1af8694a30ed4e8f76e9e85c142936"
+        }
+      },
+      "status": "passed",
+      "failure": null,
+      "original_metrics": {
+        "valid_samples": 667,
+        "duration_s": 7.992170496000001,
+        "position_rms_m": 0.09624044609560854,
+        "position_max_m": 0.21983650490023196,
+        "axis_rms_m": [
+          0.09612280185530367,
+          5.358632871850905e-09,
+          0.004757144959714313
+        ],
+        "initial_hover_rms_m": 0.0,
+        "transfer_rms_m": 0.13834005886779013,
+        "steady_hold_rms_m": 0.04897863598550024,
+        "transfer_settle_s": 0.5880893440000006,
+        "saturation_duration_s": 0.0,
+        "saturation_fraction": 0.0,
+        "allocation_residual_max": 1.8011839348494103e-15,
+        "allocation_residual_axis_max": [
+          1.7763568394002505e-15,
+          3.4999285078953565e-16,
+          2.5500435096859064e-16,
+          2.4057766430425947e-17
+        ],
+        "controller_s": {
+          "median": 6.355100777000189e-05,
+          "p95": 0.00014905397547408932,
+          "max": 0.00021657301113009453
+        },
+        "allocation_s": {
+          "median": 2.4119974114000797e-05,
+          "p95": 4.0812045335769625e-05,
+          "max": 6.707001011818647e-05
+        },
+        "rpc_step_s": {
+          "median": 0.014544774079695344,
+          "p95": 0.014685317303519695,
+          "max": 0.01529384299647063
+        },
+        "wall_loop_s": {
+          "median": 0.014872608007863164,
+          "p95": 0.014985559019260108,
+          "max": 0.015562565997242928
+        },
+        "wall_deadline_misses": 667,
+        "fallback_count": 0,
+        "collision_samples": 0,
+        "recovery_s": null,
+        "attitude_rms_rad": 0.04523961805711848,
+        "rate_rms_rad_s": 0.08920202698835077,
+        "mean_normalized_squared_motor_command": 0.35699817813022316,
+        "constraint_violation_samples": 20,
+        "constraint_violation_duration_s": 0.24000511999999996
+      },
+      "packed": "115988d5f3213d08eb8113c387de05c6dcfab0ba0787c46d96cd9b8e40735ed7"
+    },
+    "i2_slow_geometric_0": {
+      "run_id": "i2_slow_geometric_0",
+      "method": "geometric",
+      "seed": 0,
+      "controller": {
+        "position_kp": [
+          4.0,
+          4.0,
+          5.0
+        ],
+        "velocity_kp": [
+          3.0,
+          3.0,
+          3.5
+        ],
+        "attitude_kp": [
+          0.6,
+          0.7,
+          0.35
+        ],
+        "rate_kp": [
+          0.12,
+          0.14,
+          0.1
+        ]
+      },
+      "task": {
+        "trajectory": {
+          "schema": "iet-ch5/trajectory-v1",
+          "id": "agile_course",
+          "family": "spatial_lissajous",
+          "tier": "aggressive",
+          "description": "Fast 3D multi-harmonic course with rapid turn/climb/yaw coupling",
+          "initial_position": [
+            0.0,
+            0.0,
+            3.0
+          ],
+          "timing": {
+            "onset_s": 1.0,
+            "duration_s": 16.15,
+            "ramp_s": 3.3249999999999997,
+            "final_hold_s": 1.0
+          },
+          "shape": {
+            "half_width_m": 3.0,
+            "half_height_m": 1.5,
+            "vertical_amplitude_m": 0.6,
+            "third_harmonic_y_m": 0.2,
+            "third_harmonic_z_m": 0.2
+          },
+          "heading": {
+            "offset_rad": 0.0,
+            "oscillation_rad": 0.5
+          },
+          "evaluation": {
+            "position_rms_limit_m": 0.15,
+            "speed_limit_m_s": 5.0,
+            "tilt_limit_rad": 0.85
+          },
+          "safety": {
+            "max_position_error_m": 3.5,
+            "speed_limit_m_s": 7.0,
+            "tilt_limit_rad": 1.1
+          },
+          "camera_position_nwu_m": [
+            -3.0,
+            7.0,
+            11.0
+          ]
+        },
+        "condition": {
+          "id": "calm",
+          "kind": "nominal",
+          "velocity_nwu_m_s": [
+            0,
+            0.0,
+            0.0
+          ],
+          "duration_s": 100.0
+        },
+        "duration": 18.15,
+        "initial_position": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "control_period": 0.012,
+        "transfer_onset": 1.0,
+        "transfer_duration": 16.15,
+        "settle_tolerance": 0.1,
+        "settle_dwell": 1.0,
+        "hold_acceptance_rms_m": 0.15,
+        "evaluation_speed_limit": 5.0,
+        "evaluation_tilt_limit": 0.85,
+        "abort_position_error": 3.5,
+        "abort_speed": 7.0,
+        "abort_tilt_rad": 1.1,
+        "feedback": {
+          "delay_s": 0.024,
+          "noise_period": 0.012,
+          "position_std_m": 0.005,
+          "velocity_std_m_s": 0.01,
+          "attitude_std_rad": 0.001,
+          "rate_std_rad_s": 0.002
+        },
+        "controller_mass_factor": 1.1,
+        "controller_inertia_factor": 1.15,
+        "disturbance_onset": 0.0,
+        "disturbance_duration": 100.0,
+        "wind_velocity_nwu_m_s": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "software": {
+        "commit": "2f2af30cf030aaab0e75fbf824c708a1e6403a31",
+        "dirty": true,
+        "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "parameters": {
+        "mass": 1.0,
+        "J": [
+          [
+            0.006721187382936478,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.008040687069296837,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.014278875663876534
+          ]
+        ],
+        "gravity": 9.806650161743164,
+        "rotor_positions": [
+          [
+            0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ]
+        ],
+        "rotor_normals": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "rotor_directions": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "max_thrust": 4.179445266723633,
+        "max_torque": 0.05556217208504677,
+        "density_ratio": 0.9877699683345982,
+        "motor_time_constant": 0.004999999888241291,
+        "physics_dt": 0.003000064
+      },
+      "initial": {
+        "p": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "v": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "R": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "omega": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "timestamp_ns": 1797399663759151616,
+        "provenance": "AirSim paused direct ground truth at last physics timestamp"
+      },
+      "config_sha256": "2149751407abe7327cf0636a1df03b5d7393073700ac8b0e040feb439b80169b",
+      "source_hashes": {
+        "metadata.json": "f524ae5ead88982f8b8a527d2d13fef6bba6d1dcfac67a65049f26066fa6e65d",
+        "log.jsonl": "119cd1b97110bf44cff87030309202962cf606f22967a77a71179f06b15ab9c2",
+        "physics.jsonl": "c706f4635b5268acda92bf74d35bd30e2f3ea6e63cfdb5d375f671f831708ea9",
+        "result.json": "5a0457a4980f05b2738a09929841c461a0ec96baaa2819b46655c942d2e021fd"
+      },
+      "solver": null,
+      "airsim": {
+        "upstream_commit": "13448700ec2b36d6aad7a4e0909bc9daf9d3d931",
+        "hashes": {
+          "AirLib/include/vehicles/multirotor/MultiRotorPhysicsBody.hpp": "57d1d44a4cc2fdf72c8cbbde2b295f9df52e91acdafc866806f7ebd96a3cf717",
+          "AirLib/include/vehicles/multirotor/api/MultirotorApiBase.hpp": "b41dbd10d8a473b57864b4881e2bbcaebbb399549f388d484f5da2182d63f027",
+          "AirLib/include/vehicles/multirotor/RotorActuator.hpp": "b6d6bab99aa48fa81d33707b20e3bdc7ad9b3d713dc9bdb3966f980f6c9057f6",
+          "AirLib/include/physics/FastPhysicsEngine.hpp": "7ea47deb57bf8d928e893c605131077bf276d67532ecd1b2ccfc5386f3be092d",
+          "Unreal/Environments/Blocks/Plugins/AirSim/Binaries/Linux/libUE4Editor-AirSim.so": "88c360b81842ab5547eecebbe5a1816e89bb254e8ebff94e2b479bbfd7b17030",
+          "preexisting_diff_sha256": "ecd04edc482b544a96f7f5760839a7b4ff1af8694a30ed4e8f76e9e85c142936"
+        }
+      },
+      "status": "passed",
+      "failure": null,
+      "original_metrics": {
+        "valid_samples": 1513,
+        "duration_s": 18.144387072,
+        "position_rms_m": 0.004453827380065263,
+        "position_max_m": 0.008808498719703807,
+        "axis_rms_m": [
+          0.0036469902482217796,
+          0.0018884945655633146,
+          0.001723261076166949
+        ],
+        "loop_rms_m": 0.004717763362310534,
+        "transfer_settle_s": null,
+        "saturation_duration_s": 0.0,
+        "saturation_fraction": 0.0,
+        "allocation_residual_max": 1.83019320880883e-15,
+        "allocation_residual_axis_max": [
+          1.7763568394002505e-15,
+          2.981555974335137e-16,
+          4.0972000098227213e-16,
+          2.846030702774449e-17
+        ],
+        "controller_s": {
+          "median": 0.00023006298579275608,
+          "p95": 0.0004148469772189848,
+          "max": 0.0033991209929808974
+        },
+        "allocation_s": {
+          "median": 2.2500986233353615e-05,
+          "p95": 4.107456188648939e-05,
+          "max": 0.00013111100997775793
+        },
+        "rpc_step_s": {
+          "median": 0.014352701953612268,
+          "p95": 0.014528829976916314,
+          "max": 0.04311486694496125
+        },
+        "wall_loop_s": {
+          "median": 0.014866368030197918,
+          "p95": 0.014999231975525617,
+          "max": 0.04366255202330649
+        },
+        "wall_deadline_misses": 1513,
+        "fallback_count": 0,
+        "collision_samples": 0,
+        "recovery_s": null,
+        "attitude_rms_rad": 0.0006885650437378761,
+        "rate_rms_rad_s": 0.003170565133098358,
+        "mean_normalized_squared_motor_command": 0.3566320146976232,
+        "constraint_violation_samples": 0,
+        "constraint_violation_duration_s": 0.0
+      },
+      "packed": "65881d84dda60ba7f89e8934e19d1aae7d579f6219ad3a226bf65934f1835d54"
+    },
+    "i2_slow_geometric_1": {
+      "run_id": "i2_slow_geometric_1",
+      "method": "geometric",
+      "seed": 0,
+      "controller": {
+        "position_kp": [
+          4.0,
+          4.0,
+          5.0
+        ],
+        "velocity_kp": [
+          3.0,
+          3.0,
+          3.5
+        ],
+        "attitude_kp": [
+          0.6,
+          0.7,
+          0.35
+        ],
+        "rate_kp": [
+          0.12,
+          0.14,
+          0.1
+        ]
+      },
+      "task": {
+        "trajectory": {
+          "schema": "iet-ch5/trajectory-v1",
+          "id": "agile_course",
+          "family": "spatial_lissajous",
+          "tier": "aggressive",
+          "description": "Fast 3D multi-harmonic course with rapid turn/climb/yaw coupling",
+          "initial_position": [
+            0.0,
+            0.0,
+            3.0
+          ],
+          "timing": {
+            "onset_s": 1.0,
+            "duration_s": 16.15,
+            "ramp_s": 3.3249999999999997,
+            "final_hold_s": 1.0
+          },
+          "shape": {
+            "half_width_m": 3.0,
+            "half_height_m": 1.5,
+            "vertical_amplitude_m": 0.6,
+            "third_harmonic_y_m": 0.2,
+            "third_harmonic_z_m": 0.2
+          },
+          "heading": {
+            "offset_rad": 0.0,
+            "oscillation_rad": 0.5
+          },
+          "evaluation": {
+            "position_rms_limit_m": 0.15,
+            "speed_limit_m_s": 5.0,
+            "tilt_limit_rad": 0.85
+          },
+          "safety": {
+            "max_position_error_m": 3.5,
+            "speed_limit_m_s": 7.0,
+            "tilt_limit_rad": 1.1
+          },
+          "camera_position_nwu_m": [
+            -3.0,
+            7.0,
+            11.0
+          ]
+        },
+        "condition": {
+          "id": "calm",
+          "kind": "nominal",
+          "velocity_nwu_m_s": [
+            0,
+            0.0,
+            0.0
+          ],
+          "duration_s": 100.0
+        },
+        "duration": 18.15,
+        "initial_position": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "control_period": 0.012,
+        "transfer_onset": 1.0,
+        "transfer_duration": 16.15,
+        "settle_tolerance": 0.1,
+        "settle_dwell": 1.0,
+        "hold_acceptance_rms_m": 0.15,
+        "evaluation_speed_limit": 5.0,
+        "evaluation_tilt_limit": 0.85,
+        "abort_position_error": 3.5,
+        "abort_speed": 7.0,
+        "abort_tilt_rad": 1.1,
+        "feedback": {
+          "delay_s": 0.024,
+          "noise_period": 0.012,
+          "position_std_m": 0.005,
+          "velocity_std_m_s": 0.01,
+          "attitude_std_rad": 0.001,
+          "rate_std_rad_s": 0.002
+        },
+        "controller_mass_factor": 1.1,
+        "controller_inertia_factor": 1.15,
+        "disturbance_onset": 0.0,
+        "disturbance_duration": 100.0,
+        "wind_velocity_nwu_m_s": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "software": {
+        "commit": "2f2af30cf030aaab0e75fbf824c708a1e6403a31",
+        "dirty": true,
+        "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "parameters": {
+        "mass": 1.0,
+        "J": [
+          [
+            0.006721187382936478,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.008040687069296837,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.014278875663876534
+          ]
+        ],
+        "gravity": 9.806650161743164,
+        "rotor_positions": [
+          [
+            0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ]
+        ],
+        "rotor_normals": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "rotor_directions": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "max_thrust": 4.179445266723633,
+        "max_torque": 0.05556217208504677,
+        "density_ratio": 0.9877699683345982,
+        "motor_time_constant": 0.004999999888241291,
+        "physics_dt": 0.003000064
+      },
+      "initial": {
+        "p": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "v": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "R": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "omega": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "timestamp_ns": 1797399718516319744,
+        "provenance": "AirSim paused direct ground truth at last physics timestamp"
+      },
+      "config_sha256": "2149751407abe7327cf0636a1df03b5d7393073700ac8b0e040feb439b80169b",
+      "source_hashes": {
+        "metadata.json": "8be283063e4c75048e4ef6068791bddf8f40796e85aafdc640e1c4f8b44662d5",
+        "log.jsonl": "e713c612b6308a9c3d07ca19df62d06d7269458597f8aff7bd29c5b3d0a81aeb",
+        "physics.jsonl": "94623536410af9f1d825e83b3da1e4b7ba987d1c6a25b4c8d904eff9063c1e8a",
+        "result.json": "7a92c17be1e19c40fb29e3faac6dd3c511522aa02484b61d6411e73297822359"
+      },
+      "solver": null,
+      "airsim": {
+        "upstream_commit": "13448700ec2b36d6aad7a4e0909bc9daf9d3d931",
+        "hashes": {
+          "AirLib/include/vehicles/multirotor/MultiRotorPhysicsBody.hpp": "57d1d44a4cc2fdf72c8cbbde2b295f9df52e91acdafc866806f7ebd96a3cf717",
+          "AirLib/include/vehicles/multirotor/api/MultirotorApiBase.hpp": "b41dbd10d8a473b57864b4881e2bbcaebbb399549f388d484f5da2182d63f027",
+          "AirLib/include/vehicles/multirotor/RotorActuator.hpp": "b6d6bab99aa48fa81d33707b20e3bdc7ad9b3d713dc9bdb3966f980f6c9057f6",
+          "AirLib/include/physics/FastPhysicsEngine.hpp": "7ea47deb57bf8d928e893c605131077bf276d67532ecd1b2ccfc5386f3be092d",
+          "Unreal/Environments/Blocks/Plugins/AirSim/Binaries/Linux/libUE4Editor-AirSim.so": "88c360b81842ab5547eecebbe5a1816e89bb254e8ebff94e2b479bbfd7b17030",
+          "preexisting_diff_sha256": "ecd04edc482b544a96f7f5760839a7b4ff1af8694a30ed4e8f76e9e85c142936"
+        }
+      },
+      "status": "passed",
+      "failure": null,
+      "original_metrics": {
+        "valid_samples": 1513,
+        "duration_s": 18.144387072,
+        "position_rms_m": 0.004453827380065263,
+        "position_max_m": 0.008808498719703807,
+        "axis_rms_m": [
+          0.0036469902482217796,
+          0.0018884945655633146,
+          0.001723261076166949
+        ],
+        "loop_rms_m": 0.004717763362310534,
+        "transfer_settle_s": null,
+        "saturation_duration_s": 0.0,
+        "saturation_fraction": 0.0,
+        "allocation_residual_max": 1.83019320880883e-15,
+        "allocation_residual_axis_max": [
+          1.7763568394002505e-15,
+          2.981555974335137e-16,
+          4.0972000098227213e-16,
+          2.846030702774449e-17
+        ],
+        "controller_s": {
+          "median": 0.0002266529481858015,
+          "p95": 0.0004181429743766784,
+          "max": 0.0008957209065556526
+        },
+        "allocation_s": {
+          "median": 2.213090192526579e-05,
+          "p95": 3.870001528412102e-05,
+          "max": 9.686092380434275e-05
+        },
+        "rpc_step_s": {
+          "median": 0.014365001930855215,
+          "p95": 0.014518483611755072,
+          "max": 0.015404814039357007
+        },
+        "wall_loop_s": {
+          "median": 0.01486567803658545,
+          "p95": 0.014989699586294591,
+          "max": 0.02887867600657046
+        },
+        "wall_deadline_misses": 1513,
+        "fallback_count": 0,
+        "collision_samples": 0,
+        "recovery_s": null,
+        "attitude_rms_rad": 0.0006885650437378761,
+        "rate_rms_rad_s": 0.003170565133098358,
+        "mean_normalized_squared_motor_command": 0.3566320146976232,
+        "constraint_violation_samples": 0,
+        "constraint_violation_duration_s": 0.0
+      },
+      "packed": "6fb7750497d6075e2e75fda2ac7fecf76a80efbadcaf4e4e7943d7733dca50fb"
+    },
+    "i2_slow_lqr_0": {
+      "run_id": "i2_slow_lqr_0",
+      "method": "lqr",
+      "seed": 0,
+      "controller": {
+        "design_dt": 0.012,
+        "Q": [
+          8,
+          8,
+          12,
+          4,
+          4,
+          5,
+          12,
+          12,
+          8,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "W": [
+          0.5,
+          50,
+          50,
+          80
+        ]
+      },
+      "task": {
+        "trajectory": {
+          "schema": "iet-ch5/trajectory-v1",
+          "id": "agile_course",
+          "family": "spatial_lissajous",
+          "tier": "aggressive",
+          "description": "Fast 3D multi-harmonic course with rapid turn/climb/yaw coupling",
+          "initial_position": [
+            0.0,
+            0.0,
+            3.0
+          ],
+          "timing": {
+            "onset_s": 1.0,
+            "duration_s": 16.15,
+            "ramp_s": 3.3249999999999997,
+            "final_hold_s": 1.0
+          },
+          "shape": {
+            "half_width_m": 3.0,
+            "half_height_m": 1.5,
+            "vertical_amplitude_m": 0.6,
+            "third_harmonic_y_m": 0.2,
+            "third_harmonic_z_m": 0.2
+          },
+          "heading": {
+            "offset_rad": 0.0,
+            "oscillation_rad": 0.5
+          },
+          "evaluation": {
+            "position_rms_limit_m": 0.15,
+            "speed_limit_m_s": 5.0,
+            "tilt_limit_rad": 0.85
+          },
+          "safety": {
+            "max_position_error_m": 3.5,
+            "speed_limit_m_s": 7.0,
+            "tilt_limit_rad": 1.1
+          },
+          "camera_position_nwu_m": [
+            -3.0,
+            7.0,
+            11.0
+          ]
+        },
+        "condition": {
+          "id": "calm",
+          "kind": "nominal",
+          "velocity_nwu_m_s": [
+            0,
+            0.0,
+            0.0
+          ],
+          "duration_s": 100.0
+        },
+        "duration": 18.15,
+        "initial_position": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "control_period": 0.012,
+        "transfer_onset": 1.0,
+        "transfer_duration": 16.15,
+        "settle_tolerance": 0.1,
+        "settle_dwell": 1.0,
+        "hold_acceptance_rms_m": 0.15,
+        "evaluation_speed_limit": 5.0,
+        "evaluation_tilt_limit": 0.85,
+        "abort_position_error": 3.5,
+        "abort_speed": 7.0,
+        "abort_tilt_rad": 1.1,
+        "feedback": {
+          "delay_s": 0.024,
+          "noise_period": 0.012,
+          "position_std_m": 0.005,
+          "velocity_std_m_s": 0.01,
+          "attitude_std_rad": 0.001,
+          "rate_std_rad_s": 0.002
+        },
+        "controller_mass_factor": 1.1,
+        "controller_inertia_factor": 1.15,
+        "disturbance_onset": 0.0,
+        "disturbance_duration": 100.0,
+        "wind_velocity_nwu_m_s": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "software": {
+        "commit": "2f2af30cf030aaab0e75fbf824c708a1e6403a31",
+        "dirty": true,
+        "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "parameters": {
+        "mass": 1.0,
+        "J": [
+          [
+            0.006721187382936478,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.008040687069296837,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.014278875663876534
+          ]
+        ],
+        "gravity": 9.806650161743164,
+        "rotor_positions": [
+          [
+            0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ]
+        ],
+        "rotor_normals": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "rotor_directions": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "max_thrust": 4.179445266723633,
+        "max_torque": 0.05556217208504677,
+        "density_ratio": 0.9877699683345982,
+        "motor_time_constant": 0.004999999888241291,
+        "physics_dt": 0.003000064
+      },
+      "initial": {
+        "p": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "v": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "R": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "omega": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "timestamp_ns": 1797399645506762240,
+        "provenance": "AirSim paused direct ground truth at last physics timestamp"
+      },
+      "config_sha256": "439d06a7248b209a2c05ea3c15502365a452501ff04bc376abf1bf9282503944",
+      "source_hashes": {
+        "metadata.json": "3d5c56059a18bbdc8df993f90c6f8ed6d3cf2bb87cd0b12fc382f56068571e76",
+        "log.jsonl": "eb5256ea4bb2205ce9c22204ac3eba441411a8ff9817b1d4d0e710aa3306057e",
+        "physics.jsonl": "d1e1500259ee0fa1451c681f91ebc874550f3cb4c0db10ef3d738485f76597ee",
+        "result.json": "defa0b3770d0898fef32c362567184de1ff336355edf4d91ff54152b7615f932"
+      },
+      "solver": null,
+      "airsim": {
+        "upstream_commit": "13448700ec2b36d6aad7a4e0909bc9daf9d3d931",
+        "hashes": {
+          "AirLib/include/vehicles/multirotor/MultiRotorPhysicsBody.hpp": "57d1d44a4cc2fdf72c8cbbde2b295f9df52e91acdafc866806f7ebd96a3cf717",
+          "AirLib/include/vehicles/multirotor/api/MultirotorApiBase.hpp": "b41dbd10d8a473b57864b4881e2bbcaebbb399549f388d484f5da2182d63f027",
+          "AirLib/include/vehicles/multirotor/RotorActuator.hpp": "b6d6bab99aa48fa81d33707b20e3bdc7ad9b3d713dc9bdb3966f980f6c9057f6",
+          "AirLib/include/physics/FastPhysicsEngine.hpp": "7ea47deb57bf8d928e893c605131077bf276d67532ecd1b2ccfc5386f3be092d",
+          "Unreal/Environments/Blocks/Plugins/AirSim/Binaries/Linux/libUE4Editor-AirSim.so": "88c360b81842ab5547eecebbe5a1816e89bb254e8ebff94e2b479bbfd7b17030",
+          "preexisting_diff_sha256": "ecd04edc482b544a96f7f5760839a7b4ff1af8694a30ed4e8f76e9e85c142936"
+        }
+      },
+      "status": "passed",
+      "failure": null,
+      "original_metrics": {
+        "valid_samples": 1513,
+        "duration_s": 18.144387072,
+        "position_rms_m": 0.08491593240131053,
+        "position_max_m": 0.1607038685642595,
+        "axis_rms_m": [
+          0.06958564949469809,
+          0.046886542531755025,
+          0.013046267259369282
+        ],
+        "loop_rms_m": 0.09002221478921454,
+        "transfer_settle_s": null,
+        "saturation_duration_s": 0.0,
+        "saturation_fraction": 0.0,
+        "allocation_residual_max": 1.8160905665441386e-15,
+        "allocation_residual_axis_max": [
+          1.7763568394002505e-15,
+          2.9967348047499343e-16,
+          4.1573732303956668e-16,
+          2.699663409488906e-17
+        ],
+        "controller_s": {
+          "median": 9.46209765970707e-05,
+          "p95": 0.00017313600983470673,
+          "max": 0.0003534939605742693
+        },
+        "allocation_s": {
+          "median": 1.5449943020939827e-05,
+          "p95": 2.5503989309072465e-05,
+          "max": 7.927091792225838e-05
+        },
+        "rpc_step_s": {
+          "median": 0.014511993969790637,
+          "p95": 0.014654806978069247,
+          "max": 0.015101499971933663
+        },
+        "wall_loop_s": {
+          "median": 0.01487548800650984,
+          "p95": 0.014999955007806421,
+          "max": 0.027020822977647185
+        },
+        "wall_deadline_misses": 1513,
+        "fallback_count": 0,
+        "collision_samples": 0,
+        "recovery_s": null,
+        "attitude_rms_rad": 0.04032777090338393,
+        "rate_rms_rad_s": 0.047046927863643125,
+        "mean_normalized_squared_motor_command": 0.3566358064602979,
+        "constraint_violation_samples": 0,
+        "constraint_violation_duration_s": 0.0
+      },
+      "packed": "46eac3eacf68cd2719195cf67c392cb7fad1224849788dd9f11a67ce19b24815"
+    },
+    "i2_slow_lqr_1": {
+      "run_id": "i2_slow_lqr_1",
+      "method": "lqr",
+      "seed": 0,
+      "controller": {
+        "design_dt": 0.012,
+        "Q": [
+          8,
+          8,
+          12,
+          4,
+          4,
+          5,
+          12,
+          12,
+          8,
+          0.3,
+          0.3,
+          0.3
+        ],
+        "W": [
+          0.5,
+          50,
+          50,
+          80
+        ]
+      },
+      "task": {
+        "trajectory": {
+          "schema": "iet-ch5/trajectory-v1",
+          "id": "agile_course",
+          "family": "spatial_lissajous",
+          "tier": "aggressive",
+          "description": "Fast 3D multi-harmonic course with rapid turn/climb/yaw coupling",
+          "initial_position": [
+            0.0,
+            0.0,
+            3.0
+          ],
+          "timing": {
+            "onset_s": 1.0,
+            "duration_s": 16.15,
+            "ramp_s": 3.3249999999999997,
+            "final_hold_s": 1.0
+          },
+          "shape": {
+            "half_width_m": 3.0,
+            "half_height_m": 1.5,
+            "vertical_amplitude_m": 0.6,
+            "third_harmonic_y_m": 0.2,
+            "third_harmonic_z_m": 0.2
+          },
+          "heading": {
+            "offset_rad": 0.0,
+            "oscillation_rad": 0.5
+          },
+          "evaluation": {
+            "position_rms_limit_m": 0.15,
+            "speed_limit_m_s": 5.0,
+            "tilt_limit_rad": 0.85
+          },
+          "safety": {
+            "max_position_error_m": 3.5,
+            "speed_limit_m_s": 7.0,
+            "tilt_limit_rad": 1.1
+          },
+          "camera_position_nwu_m": [
+            -3.0,
+            7.0,
+            11.0
+          ]
+        },
+        "condition": {
+          "id": "calm",
+          "kind": "nominal",
+          "velocity_nwu_m_s": [
+            0,
+            0.0,
+            0.0
+          ],
+          "duration_s": 100.0
+        },
+        "duration": 18.15,
+        "initial_position": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "control_period": 0.012,
+        "transfer_onset": 1.0,
+        "transfer_duration": 16.15,
+        "settle_tolerance": 0.1,
+        "settle_dwell": 1.0,
+        "hold_acceptance_rms_m": 0.15,
+        "evaluation_speed_limit": 5.0,
+        "evaluation_tilt_limit": 0.85,
+        "abort_position_error": 3.5,
+        "abort_speed": 7.0,
+        "abort_tilt_rad": 1.1,
+        "feedback": {
+          "delay_s": 0.024,
+          "noise_period": 0.012,
+          "position_std_m": 0.005,
+          "velocity_std_m_s": 0.01,
+          "attitude_std_rad": 0.001,
+          "rate_std_rad_s": 0.002
+        },
+        "controller_mass_factor": 1.1,
+        "controller_inertia_factor": 1.15,
+        "disturbance_onset": 0.0,
+        "disturbance_duration": 100.0,
+        "wind_velocity_nwu_m_s": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "software": {
+        "commit": "2f2af30cf030aaab0e75fbf824c708a1e6403a31",
+        "dirty": true,
+        "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "parameters": {
+        "mass": 1.0,
+        "J": [
+          [
+            0.006721187382936478,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.008040687069296837,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.014278875663876534
+          ]
+        ],
+        "gravity": 9.806650161743164,
+        "rotor_positions": [
+          [
+            0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ]
+        ],
+        "rotor_normals": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "rotor_directions": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "max_thrust": 4.179445266723633,
+        "max_torque": 0.05556217208504677,
+        "density_ratio": 0.9877699683345982,
+        "motor_time_constant": 0.004999999888241291,
+        "physics_dt": 0.003000064
+      },
+      "initial": {
+        "p": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "v": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "R": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "omega": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "timestamp_ns": 1797399700263930368,
+        "provenance": "AirSim paused direct ground truth at last physics timestamp"
+      },
+      "config_sha256": "439d06a7248b209a2c05ea3c15502365a452501ff04bc376abf1bf9282503944",
+      "source_hashes": {
+        "metadata.json": "9a8cb45ac532746e8d5edaa5cf6a8309587beec1ee7e08a9ded37f07a640340a",
+        "log.jsonl": "e301b8cec0a93bbbffeeff6474e9c26359db4583c48913fd2254eff7bdf2824d",
+        "physics.jsonl": "46688cb9cb896eb852988e3be2fa81356a7695a9027788f8341247e3008a504a",
+        "result.json": "eeea0268d782ec3d3744440aeb20d5df8143eded81674bc8105fc2a025e7e444"
+      },
+      "solver": null,
+      "airsim": {
+        "upstream_commit": "13448700ec2b36d6aad7a4e0909bc9daf9d3d931",
+        "hashes": {
+          "AirLib/include/vehicles/multirotor/MultiRotorPhysicsBody.hpp": "57d1d44a4cc2fdf72c8cbbde2b295f9df52e91acdafc866806f7ebd96a3cf717",
+          "AirLib/include/vehicles/multirotor/api/MultirotorApiBase.hpp": "b41dbd10d8a473b57864b4881e2bbcaebbb399549f388d484f5da2182d63f027",
+          "AirLib/include/vehicles/multirotor/RotorActuator.hpp": "b6d6bab99aa48fa81d33707b20e3bdc7ad9b3d713dc9bdb3966f980f6c9057f6",
+          "AirLib/include/physics/FastPhysicsEngine.hpp": "7ea47deb57bf8d928e893c605131077bf276d67532ecd1b2ccfc5386f3be092d",
+          "Unreal/Environments/Blocks/Plugins/AirSim/Binaries/Linux/libUE4Editor-AirSim.so": "88c360b81842ab5547eecebbe5a1816e89bb254e8ebff94e2b479bbfd7b17030",
+          "preexisting_diff_sha256": "ecd04edc482b544a96f7f5760839a7b4ff1af8694a30ed4e8f76e9e85c142936"
+        }
+      },
+      "status": "passed",
+      "failure": null,
+      "original_metrics": {
+        "valid_samples": 1513,
+        "duration_s": 18.144387072,
+        "position_rms_m": 0.08491593240131053,
+        "position_max_m": 0.1607038685642595,
+        "axis_rms_m": [
+          0.06958564949469809,
+          0.046886542531755025,
+          0.013046267259369282
+        ],
+        "loop_rms_m": 0.09002221478921454,
+        "transfer_settle_s": null,
+        "saturation_duration_s": 0.0,
+        "saturation_fraction": 0.0,
+        "allocation_residual_max": 1.8160905665441386e-15,
+        "allocation_residual_axis_max": [
+          1.7763568394002505e-15,
+          2.9967348047499343e-16,
+          4.1573732303956668e-16,
+          2.699663409488906e-17
+        ],
+        "controller_s": {
+          "median": 9.204109665006399e-05,
+          "p95": 0.0001567280618473886,
+          "max": 0.0006272669415920973
+        },
+        "allocation_s": {
+          "median": 1.4989986084401608e-05,
+          "p95": 2.3264391347765913e-05,
+          "max": 0.0001338610891252756
+        },
+        "rpc_step_s": {
+          "median": 0.014525434002280235,
+          "p95": 0.014663378009572625,
+          "max": 0.015324002946726978
+        },
+        "wall_loop_s": {
+          "median": 0.014879498048685491,
+          "p95": 0.014995562005788087,
+          "max": 0.01683851203415543
+        },
+        "wall_deadline_misses": 1513,
+        "fallback_count": 0,
+        "collision_samples": 0,
+        "recovery_s": null,
+        "attitude_rms_rad": 0.04032777090338393,
+        "rate_rms_rad_s": 0.047046927863643125,
+        "mean_normalized_squared_motor_command": 0.3566358064602979,
+        "constraint_violation_samples": 0,
+        "constraint_violation_duration_s": 0.0
+      },
+      "packed": "fde87e441cfb45d1aec1a5421e57a11c2e8183759e603308cc39ccf7eacb3e77"
+    },
+    "i2_slow_pid_0": {
+      "run_id": "i2_slow_pid_0",
+      "method": "pid",
+      "seed": 0,
+      "controller": {
+        "outer_period": 0.036,
+        "position_kp": [
+          0.9,
+          0.9,
+          1.1
+        ],
+        "velocity_kp": [
+          2.5,
+          2.5,
+          3.0
+        ],
+        "velocity_ki": [
+          0.12,
+          0.12,
+          0.2
+        ],
+        "velocity_limit": 2.0,
+        "velocity_integral_limit": 1.0,
+        "acceleration_limit": 2.5,
+        "attitude_kp": [
+          7.0,
+          7.0,
+          5.0
+        ],
+        "rate_kp": [
+          18.0,
+          18.0,
+          12.0
+        ],
+        "rate_ki": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "rate_limit": 2.0,
+        "rate_integral_limit": 0.5,
+        "rate_filter_tc": 0.008
+      },
+      "task": {
+        "trajectory": {
+          "schema": "iet-ch5/trajectory-v1",
+          "id": "agile_course",
+          "family": "spatial_lissajous",
+          "tier": "aggressive",
+          "description": "Fast 3D multi-harmonic course with rapid turn/climb/yaw coupling",
+          "initial_position": [
+            0.0,
+            0.0,
+            3.0
+          ],
+          "timing": {
+            "onset_s": 1.0,
+            "duration_s": 16.15,
+            "ramp_s": 3.3249999999999997,
+            "final_hold_s": 1.0
+          },
+          "shape": {
+            "half_width_m": 3.0,
+            "half_height_m": 1.5,
+            "vertical_amplitude_m": 0.6,
+            "third_harmonic_y_m": 0.2,
+            "third_harmonic_z_m": 0.2
+          },
+          "heading": {
+            "offset_rad": 0.0,
+            "oscillation_rad": 0.5
+          },
+          "evaluation": {
+            "position_rms_limit_m": 0.15,
+            "speed_limit_m_s": 5.0,
+            "tilt_limit_rad": 0.85
+          },
+          "safety": {
+            "max_position_error_m": 3.5,
+            "speed_limit_m_s": 7.0,
+            "tilt_limit_rad": 1.1
+          },
+          "camera_position_nwu_m": [
+            -3.0,
+            7.0,
+            11.0
+          ]
+        },
+        "condition": {
+          "id": "calm",
+          "kind": "nominal",
+          "velocity_nwu_m_s": [
+            0,
+            0.0,
+            0.0
+          ],
+          "duration_s": 100.0
+        },
+        "duration": 18.15,
+        "initial_position": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "control_period": 0.012,
+        "transfer_onset": 1.0,
+        "transfer_duration": 16.15,
+        "settle_tolerance": 0.1,
+        "settle_dwell": 1.0,
+        "hold_acceptance_rms_m": 0.15,
+        "evaluation_speed_limit": 5.0,
+        "evaluation_tilt_limit": 0.85,
+        "abort_position_error": 3.5,
+        "abort_speed": 7.0,
+        "abort_tilt_rad": 1.1,
+        "feedback": {
+          "delay_s": 0.024,
+          "noise_period": 0.012,
+          "position_std_m": 0.005,
+          "velocity_std_m_s": 0.01,
+          "attitude_std_rad": 0.001,
+          "rate_std_rad_s": 0.002
+        },
+        "controller_mass_factor": 1.1,
+        "controller_inertia_factor": 1.15,
+        "disturbance_onset": 0.0,
+        "disturbance_duration": 100.0,
+        "wind_velocity_nwu_m_s": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "software": {
+        "commit": "2f2af30cf030aaab0e75fbf824c708a1e6403a31",
+        "dirty": true,
+        "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "parameters": {
+        "mass": 1.0,
+        "J": [
+          [
+            0.006721187382936478,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.008040687069296837,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.014278875663876534
+          ]
+        ],
+        "gravity": 9.806650161743164,
+        "rotor_positions": [
+          [
+            0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ]
+        ],
+        "rotor_normals": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "rotor_directions": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "max_thrust": 4.179445266723633,
+        "max_torque": 0.05556217208504677,
+        "density_ratio": 0.9878649465530241,
+        "motor_time_constant": 0.004999999888241291,
+        "physics_dt": 0.003000064
+      },
+      "initial": {
+        "p": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "v": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "R": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "omega": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "timestamp_ns": 1797399627254372864,
+        "provenance": "AirSim paused direct ground truth at last physics timestamp"
+      },
+      "config_sha256": "4a39ceda5ab0b0ff36bb6b431d2fb2735859734e3674813524e931bdc13972fb",
+      "source_hashes": {
+        "metadata.json": "4b3699cac859e0a9244d5b62dae4d0ed9bc00d8cda35ee6febe9737fe747a1cd",
+        "log.jsonl": "1a0f56bd8d53666d74c5979eb7c3138bf2618d20a9068f0ec5f6c914e421a47f",
+        "physics.jsonl": "5385e8d2f8a65a8f9a72ed76e0cf2c2d2fb029936e449189bec215cd1df1ca3b",
+        "result.json": "6a15637af97d1d2a1c57df1c6937f8e47359d6b5d21070eabb0379fb062f7cb4"
+      },
+      "solver": null,
+      "airsim": {
+        "upstream_commit": "13448700ec2b36d6aad7a4e0909bc9daf9d3d931",
+        "hashes": {
+          "AirLib/include/vehicles/multirotor/MultiRotorPhysicsBody.hpp": "57d1d44a4cc2fdf72c8cbbde2b295f9df52e91acdafc866806f7ebd96a3cf717",
+          "AirLib/include/vehicles/multirotor/api/MultirotorApiBase.hpp": "b41dbd10d8a473b57864b4881e2bbcaebbb399549f388d484f5da2182d63f027",
+          "AirLib/include/vehicles/multirotor/RotorActuator.hpp": "b6d6bab99aa48fa81d33707b20e3bdc7ad9b3d713dc9bdb3966f980f6c9057f6",
+          "AirLib/include/physics/FastPhysicsEngine.hpp": "7ea47deb57bf8d928e893c605131077bf276d67532ecd1b2ccfc5386f3be092d",
+          "Unreal/Environments/Blocks/Plugins/AirSim/Binaries/Linux/libUE4Editor-AirSim.so": "88c360b81842ab5547eecebbe5a1816e89bb254e8ebff94e2b479bbfd7b17030",
+          "preexisting_diff_sha256": "ecd04edc482b544a96f7f5760839a7b4ff1af8694a30ed4e8f76e9e85c142936"
+        }
+      },
+      "status": "passed",
+      "failure": null,
+      "original_metrics": {
+        "valid_samples": 1513,
+        "duration_s": 18.144387072,
+        "position_rms_m": 0.058952792017356793,
+        "position_max_m": 0.13043581683884836,
+        "axis_rms_m": [
+          0.014503110322412718,
+          0.057013703761127056,
+          0.0038117005464882985
+        ],
+        "loop_rms_m": 0.06204660452870872,
+        "transfer_settle_s": null,
+        "saturation_duration_s": 0.0,
+        "saturation_fraction": 0.0,
+        "allocation_residual_max": 1.8087199809797865e-15,
+        "allocation_residual_axis_max": [
+          1.7763568394002505e-15,
+          3.8163916471489756e-16,
+          2.6038470424954996e-16,
+          2.6020852139652106e-17
+        ],
+        "controller_s": {
+          "median": 6.187090184539557e-05,
+          "p95": 0.00015633942093700164,
+          "max": 0.0004983560647815466
+        },
+        "allocation_s": {
+          "median": 2.280005719512701e-05,
+          "p95": 4.0988391265273085e-05,
+          "max": 0.000205162912607193
+        },
+        "rpc_step_s": {
+          "median": 0.014512984082102776,
+          "p95": 0.01466607959009707,
+          "max": 0.01545391499530524
+        },
+        "wall_loop_s": {
+          "median": 0.014858637936413288,
+          "p95": 0.014992961357347668,
+          "max": 0.036020532017573714
+        },
+        "wall_deadline_misses": 1513,
+        "fallback_count": 0,
+        "collision_samples": 0,
+        "recovery_s": null,
+        "attitude_rms_rad": 0.023035854748347177,
+        "rate_rms_rad_s": 0.022532601205476524,
+        "mean_normalized_squared_motor_command": 0.3574819488924856,
+        "constraint_violation_samples": 0,
+        "constraint_violation_duration_s": 0.0
+      },
+      "packed": "94c2d6ab8a79e64839229e6b24f10aa466a2c26a8440ed1d42444f27a6d259a1"
+    },
+    "i2_slow_pid_1": {
+      "run_id": "i2_slow_pid_1",
+      "method": "pid",
+      "seed": 0,
+      "controller": {
+        "outer_period": 0.036,
+        "position_kp": [
+          0.9,
+          0.9,
+          1.1
+        ],
+        "velocity_kp": [
+          2.5,
+          2.5,
+          3.0
+        ],
+        "velocity_ki": [
+          0.12,
+          0.12,
+          0.2
+        ],
+        "velocity_limit": 2.0,
+        "velocity_integral_limit": 1.0,
+        "acceleration_limit": 2.5,
+        "attitude_kp": [
+          7.0,
+          7.0,
+          5.0
+        ],
+        "rate_kp": [
+          18.0,
+          18.0,
+          12.0
+        ],
+        "rate_ki": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "rate_limit": 2.0,
+        "rate_integral_limit": 0.5,
+        "rate_filter_tc": 0.008
+      },
+      "task": {
+        "trajectory": {
+          "schema": "iet-ch5/trajectory-v1",
+          "id": "agile_course",
+          "family": "spatial_lissajous",
+          "tier": "aggressive",
+          "description": "Fast 3D multi-harmonic course with rapid turn/climb/yaw coupling",
+          "initial_position": [
+            0.0,
+            0.0,
+            3.0
+          ],
+          "timing": {
+            "onset_s": 1.0,
+            "duration_s": 16.15,
+            "ramp_s": 3.3249999999999997,
+            "final_hold_s": 1.0
+          },
+          "shape": {
+            "half_width_m": 3.0,
+            "half_height_m": 1.5,
+            "vertical_amplitude_m": 0.6,
+            "third_harmonic_y_m": 0.2,
+            "third_harmonic_z_m": 0.2
+          },
+          "heading": {
+            "offset_rad": 0.0,
+            "oscillation_rad": 0.5
+          },
+          "evaluation": {
+            "position_rms_limit_m": 0.15,
+            "speed_limit_m_s": 5.0,
+            "tilt_limit_rad": 0.85
+          },
+          "safety": {
+            "max_position_error_m": 3.5,
+            "speed_limit_m_s": 7.0,
+            "tilt_limit_rad": 1.1
+          },
+          "camera_position_nwu_m": [
+            -3.0,
+            7.0,
+            11.0
+          ]
+        },
+        "condition": {
+          "id": "calm",
+          "kind": "nominal",
+          "velocity_nwu_m_s": [
+            0,
+            0.0,
+            0.0
+          ],
+          "duration_s": 100.0
+        },
+        "duration": 18.15,
+        "initial_position": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "control_period": 0.012,
+        "transfer_onset": 1.0,
+        "transfer_duration": 16.15,
+        "settle_tolerance": 0.1,
+        "settle_dwell": 1.0,
+        "hold_acceptance_rms_m": 0.15,
+        "evaluation_speed_limit": 5.0,
+        "evaluation_tilt_limit": 0.85,
+        "abort_position_error": 3.5,
+        "abort_speed": 7.0,
+        "abort_tilt_rad": 1.1,
+        "feedback": {
+          "delay_s": 0.024,
+          "noise_period": 0.012,
+          "position_std_m": 0.005,
+          "velocity_std_m_s": 0.01,
+          "attitude_std_rad": 0.001,
+          "rate_std_rad_s": 0.002
+        },
+        "controller_mass_factor": 1.1,
+        "controller_inertia_factor": 1.15,
+        "disturbance_onset": 0.0,
+        "disturbance_duration": 100.0,
+        "wind_velocity_nwu_m_s": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "software": {
+        "commit": "2f2af30cf030aaab0e75fbf824c708a1e6403a31",
+        "dirty": true,
+        "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "parameters": {
+        "mass": 1.0,
+        "J": [
+          [
+            0.006721187382936478,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.008040687069296837,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.014278875663876534
+          ]
+        ],
+        "gravity": 9.806650161743164,
+        "rotor_positions": [
+          [
+            0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ]
+        ],
+        "rotor_normals": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "rotor_directions": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "max_thrust": 4.179445266723633,
+        "max_torque": 0.05556217208504677,
+        "density_ratio": 0.9877699683345982,
+        "motor_time_constant": 0.004999999888241291,
+        "physics_dt": 0.003000064
+      },
+      "initial": {
+        "p": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "v": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "R": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "omega": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "timestamp_ns": 1797399682011540992,
+        "provenance": "AirSim paused direct ground truth at last physics timestamp"
+      },
+      "config_sha256": "4a39ceda5ab0b0ff36bb6b431d2fb2735859734e3674813524e931bdc13972fb",
+      "source_hashes": {
+        "metadata.json": "26f1db0d85fe1ef41445a01123f8d0f3961ba4d6a8b0aeffc527fdbd298d90ea",
+        "log.jsonl": "f58195aff146737d1c550a919b7a2814f554324b867ef0a8f073baef35194083",
+        "physics.jsonl": "0641c7c4210d4b41472f3f84e1969c0fb268699f4f05bced0db6fddea0a0ed11",
+        "result.json": "0f6fbfeba85d59e937f334b6656feb4b062cd0fd128b307b55ed1ed59c24f257"
+      },
+      "solver": null,
+      "airsim": {
+        "upstream_commit": "13448700ec2b36d6aad7a4e0909bc9daf9d3d931",
+        "hashes": {
+          "AirLib/include/vehicles/multirotor/MultiRotorPhysicsBody.hpp": "57d1d44a4cc2fdf72c8cbbde2b295f9df52e91acdafc866806f7ebd96a3cf717",
+          "AirLib/include/vehicles/multirotor/api/MultirotorApiBase.hpp": "b41dbd10d8a473b57864b4881e2bbcaebbb399549f388d484f5da2182d63f027",
+          "AirLib/include/vehicles/multirotor/RotorActuator.hpp": "b6d6bab99aa48fa81d33707b20e3bdc7ad9b3d713dc9bdb3966f980f6c9057f6",
+          "AirLib/include/physics/FastPhysicsEngine.hpp": "7ea47deb57bf8d928e893c605131077bf276d67532ecd1b2ccfc5386f3be092d",
+          "Unreal/Environments/Blocks/Plugins/AirSim/Binaries/Linux/libUE4Editor-AirSim.so": "88c360b81842ab5547eecebbe5a1816e89bb254e8ebff94e2b479bbfd7b17030",
+          "preexisting_diff_sha256": "ecd04edc482b544a96f7f5760839a7b4ff1af8694a30ed4e8f76e9e85c142936"
+        }
+      },
+      "status": "passed",
+      "failure": null,
+      "original_metrics": {
+        "valid_samples": 1513,
+        "duration_s": 18.144387072,
+        "position_rms_m": 0.05894800415941717,
+        "position_max_m": 0.13044919103569252,
+        "axis_rms_m": [
+          0.014502278012999028,
+          0.05700975481478464,
+          0.003799866151654405
+        ],
+        "loop_rms_m": 0.06204150961531929,
+        "transfer_settle_s": null,
+        "saturation_duration_s": 0.0,
+        "saturation_fraction": 0.0,
+        "allocation_residual_max": 1.815543825811765e-15,
+        "allocation_residual_axis_max": [
+          1.7763568394002505e-15,
+          3.1138286393783687e-16,
+          4.7366082410460475e-16,
+          2.5898879395247487e-17
+        ],
+        "controller_s": {
+          "median": 6.029102951288223e-05,
+          "p95": 0.0001509719993919134,
+          "max": 0.0008801409276202321
+        },
+        "allocation_s": {
+          "median": 2.2470951080322266e-05,
+          "p95": 3.738794475793836e-05,
+          "max": 0.00012136204168200493
+        },
+        "rpc_step_s": {
+          "median": 0.014520583907142282,
+          "p95": 0.014662884012795984,
+          "max": 0.015341654070653021
+        },
+        "wall_loop_s": {
+          "median": 0.01486303808633238,
+          "p95": 0.014975791075266897,
+          "max": 0.015658777905628085
+        },
+        "wall_deadline_misses": 1513,
+        "fallback_count": 0,
+        "collision_samples": 0,
+        "recovery_s": null,
+        "attitude_rms_rad": 0.02303607608473815,
+        "rate_rms_rad_s": 0.022531711891980166,
+        "mean_normalized_squared_motor_command": 0.35748173041655096,
+        "constraint_violation_samples": 0,
+        "constraint_violation_duration_s": 0.0
+      },
+      "packed": "1da570bc7a315c55f72e9403a2bd95c185b927fd53a950e2ca0b2bd4aa41cce2"
+    },
+    "i2_slow_pid_matched": {
+      "run_id": "i2_slow_pid_matched",
+      "method": "pid",
+      "seed": 0,
+      "controller": {
+        "outer_period": 0.036,
+        "position_kp": [
+          0.9,
+          0.9,
+          1.1
+        ],
+        "velocity_kp": [
+          2.5,
+          2.5,
+          3.0
+        ],
+        "velocity_ki": [
+          0.12,
+          0.12,
+          0.2
+        ],
+        "velocity_limit": 2.0,
+        "velocity_integral_limit": 1.0,
+        "acceleration_limit": 2.5,
+        "attitude_kp": [
+          7.0,
+          7.0,
+          5.0
+        ],
+        "rate_kp": [
+          18.0,
+          18.0,
+          12.0
+        ],
+        "rate_ki": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "rate_limit": 2.0,
+        "rate_integral_limit": 0.5,
+        "rate_filter_tc": 0.008
+      },
+      "task": {
+        "trajectory": {
+          "schema": "iet-ch5/trajectory-v1",
+          "id": "agile_course",
+          "family": "spatial_lissajous",
+          "tier": "aggressive",
+          "description": "Fast 3D multi-harmonic course with rapid turn/climb/yaw coupling",
+          "initial_position": [
+            0.0,
+            0.0,
+            3.0
+          ],
+          "timing": {
+            "onset_s": 1.0,
+            "duration_s": 16.15,
+            "ramp_s": 3.3249999999999997,
+            "final_hold_s": 1.0
+          },
+          "shape": {
+            "half_width_m": 3.0,
+            "half_height_m": 1.5,
+            "vertical_amplitude_m": 0.6,
+            "third_harmonic_y_m": 0.2,
+            "third_harmonic_z_m": 0.2
+          },
+          "heading": {
+            "offset_rad": 0.0,
+            "oscillation_rad": 0.5
+          },
+          "evaluation": {
+            "position_rms_limit_m": 0.15,
+            "speed_limit_m_s": 5.0,
+            "tilt_limit_rad": 0.85
+          },
+          "safety": {
+            "max_position_error_m": 3.5,
+            "speed_limit_m_s": 7.0,
+            "tilt_limit_rad": 1.1
+          },
+          "camera_position_nwu_m": [
+            -3.0,
+            7.0,
+            11.0
+          ]
+        },
+        "condition": {
+          "id": "calm",
+          "kind": "nominal",
+          "velocity_nwu_m_s": [
+            0,
+            0.0,
+            0.0
+          ],
+          "duration_s": 100.0
+        },
+        "duration": 18.15,
+        "initial_position": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "control_period": 0.012,
+        "transfer_onset": 1.0,
+        "transfer_duration": 16.15,
+        "settle_tolerance": 0.1,
+        "settle_dwell": 1.0,
+        "hold_acceptance_rms_m": 0.15,
+        "evaluation_speed_limit": 5.0,
+        "evaluation_tilt_limit": 0.85,
+        "abort_position_error": 3.5,
+        "abort_speed": 7.0,
+        "abort_tilt_rad": 1.1,
+        "feedback": {
+          "delay_s": 0.024,
+          "noise_period": 0.012,
+          "position_std_m": 0.005,
+          "velocity_std_m_s": 0.01,
+          "attitude_std_rad": 0.001,
+          "rate_std_rad_s": 0.002
+        },
+        "controller_mass_factor": 1.1,
+        "controller_inertia_factor": 1.15,
+        "disturbance_onset": 0.0,
+        "disturbance_duration": 100.0,
+        "wind_velocity_nwu_m_s": [
+          0,
+          0.0,
+          0.0
+        ]
+      },
+      "software": {
+        "commit": "5a4db969899762e89a7b5e80f90c4eb6d29c9c1b",
+        "dirty": true,
+        "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "parameters": {
+        "mass": 1.0,
+        "J": [
+          [
+            0.006721187382936478,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.008040687069296837,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.014278875663876534
+          ]
+        ],
+        "gravity": 9.806650161743164,
+        "rotor_positions": [
+          [
+            0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ]
+        ],
+        "rotor_normals": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "rotor_directions": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "max_thrust": 4.179445266723633,
+        "max_torque": 0.05556217208504677,
+        "density_ratio": 0.9877699683345982,
+        "motor_time_constant": 0.004999999888241291,
+        "physics_dt": 0.003000064
+      },
+      "initial": {
+        "p": [
+          0.0,
+          0.0,
+          3.0
+        ],
+        "v": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "R": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "omega": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "timestamp_ns": 1797400087614384128,
+        "provenance": "AirSim paused direct ground truth at last physics timestamp"
+      },
+      "config_sha256": "4a39ceda5ab0b0ff36bb6b431d2fb2735859734e3674813524e931bdc13972fb",
+      "source_hashes": {
+        "metadata.json": "7358db4482ad298a34142590fa933b6f1d9ed660d1d225489de17902da817595",
+        "log.jsonl": "83c5d2ecc350a098ec36174e62f33e7347b3c16ac10a40bd6f9b9e0faf96d0d4",
+        "physics.jsonl": "14b9cf19355ad51fbe10cf738a0c93a04dccd72526ff3274f1c5377c6992bee3",
+        "result.json": "1938c3bcb591ca37706dcfb5a41045ee127b3f0dff4816ae640514895dc5d543"
+      },
+      "solver": null,
+      "airsim": {
+        "upstream_commit": "13448700ec2b36d6aad7a4e0909bc9daf9d3d931",
+        "hashes": {
+          "AirLib/include/vehicles/multirotor/MultiRotorPhysicsBody.hpp": "57d1d44a4cc2fdf72c8cbbde2b295f9df52e91acdafc866806f7ebd96a3cf717",
+          "AirLib/include/vehicles/multirotor/api/MultirotorApiBase.hpp": "b41dbd10d8a473b57864b4881e2bbcaebbb399549f388d484f5da2182d63f027",
+          "AirLib/include/vehicles/multirotor/RotorActuator.hpp": "b6d6bab99aa48fa81d33707b20e3bdc7ad9b3d713dc9bdb3966f980f6c9057f6",
+          "AirLib/include/physics/FastPhysicsEngine.hpp": "7ea47deb57bf8d928e893c605131077bf276d67532ecd1b2ccfc5386f3be092d",
+          "Unreal/Environments/Blocks/Plugins/AirSim/Binaries/Linux/libUE4Editor-AirSim.so": "88c360b81842ab5547eecebbe5a1816e89bb254e8ebff94e2b479bbfd7b17030",
+          "preexisting_diff_sha256": "ecd04edc482b544a96f7f5760839a7b4ff1af8694a30ed4e8f76e9e85c142936"
+        }
+      },
+      "status": "passed",
+      "failure": null,
+      "original_metrics": {
+        "valid_samples": 1513,
+        "duration_s": 18.144387072,
+        "position_rms_m": 0.05894800415941717,
+        "position_max_m": 0.13044919103569252,
+        "axis_rms_m": [
+          0.014502278012999028,
+          0.05700975481478464,
+          0.003799866151654405
+        ],
+        "loop_rms_m": 0.06204150961531929,
+        "transfer_settle_s": null,
+        "saturation_duration_s": 0.0,
+        "saturation_fraction": 0.0,
+        "allocation_residual_max": 1.815543825811765e-15,
+        "allocation_residual_axis_max": [
+          1.7763568394002505e-15,
+          3.1138286393783687e-16,
+          4.7366082410460475e-16,
+          2.5898879395247487e-17
+        ],
+        "controller_s": {
+          "median": 6.128102540969849e-05,
+          "p95": 0.00014876539353281251,
+          "max": 0.0003385239979252219
+        },
+        "allocation_s": {
+          "median": 2.3731030523777008e-05,
+          "p95": 3.8722623139619806e-05,
+          "max": 0.00010234094224870205
+        },
+        "rpc_step_s": {
+          "median": 0.014523423975333571,
+          "p95": 0.014666191046126187,
+          "max": 0.015389394015073776
+        },
+        "wall_loop_s": {
+          "median": 0.014868726953864098,
+          "p95": 0.01497755094897002,
+          "max": 0.02116688305977732
+        },
+        "wall_deadline_misses": 1513,
+        "fallback_count": 0,
+        "collision_samples": 0,
+        "recovery_s": null,
+        "attitude_rms_rad": 0.02303607608473815,
+        "rate_rms_rad_s": 0.022531711891980166,
+        "mean_normalized_squared_motor_command": 0.35748173041655096,
+        "constraint_violation_samples": 0,
+        "constraint_violation_duration_s": 0.0
+      },
+      "packed": "1dbb7e32d855cdce06552ce1b8ec9b433c152c136282c42052b54b92a1870d3d"
+    },
+    "i3_high": {
+      "run_id": "i3_high",
+      "method": "dob",
+      "seed": 0,
+      "controller": {
+        "enabled": true,
+        "bandwidth_rad_s": 30.0,
+        "force_bound_N": 2.0,
+        "nominal": {
+          "position_kp": [
+            4.0,
+            4.0,
+            5.0
+          ],
+          "velocity_kp": [
+            3.0,
+            3.0,
+            3.5
+          ],
+          "attitude_kp": [
+            0.6,
+            0.7,
+            0.35
+          ],
+          "rate_kp": [
+            0.12,
+            0.14,
+            0.1
+          ]
+        }
+      },
+      "task": {
+        "control_period": 0.012,
+        "initial_position": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "duration": 12.0,
+        "transfer_onset": 2.0,
+        "transfer_duration": 4.0,
+        "transfer_displacement": [
+          0.6,
+          0.4,
+          0.3
+        ],
+        "circle_onset": 2.0,
+        "circle_duration": 14.0,
+        "circle_radius": 0.5,
+        "circle_total_duration": 20.0,
+        "disturbance_onset": 7.0,
+        "disturbance_duration": 2.0,
+        "settle_tolerance": 0.1,
+        "settle_dwell": 1.0,
+        "abort_position_error": 3.0,
+        "abort_tilt_rad": 0.7,
+        "abort_speed": 4.0,
+        "hold_acceptance_rms_m": 0.1,
+        "wind_velocity_nwu_m_s": [
+          8.0,
+          -4.0,
+          0.0
+        ],
+        "controller_mass_factor": 1.1,
+        "controller_inertia_factor": 1.15,
+        "feedback": {
+          "delay_s": 0.024,
+          "noise_period": 0.012,
+          "position_std_m": 0.005,
+          "velocity_std_m_s": 0.01,
+          "attitude_std_rad": 0.001,
+          "rate_std_rad_s": 0.002
+        }
+      },
+      "software": {
+        "commit": "2f2af30cf030aaab0e75fbf824c708a1e6403a31",
+        "dirty": true,
+        "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "parameters": {
+        "mass": 1.0,
+        "J": [
+          [
+            0.006721187382936478,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.008040687069296837,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.014278875663876534
+          ]
+        ],
+        "gravity": 9.806650161743164,
+        "rotor_positions": [
+          [
+            0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ]
+        ],
+        "rotor_normals": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "rotor_directions": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "max_thrust": 4.179445266723633,
+        "max_torque": 0.05556217208504677,
+        "density_ratio": 0.9877699683345982,
+        "motor_time_constant": 0.004999999888241291,
+        "physics_dt": 0.003000064
+      },
+      "initial": {
+        "p": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "v": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "R": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "omega": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "timestamp_ns": 1797399736768709120,
+        "provenance": "AirSim paused direct ground truth at last physics timestamp"
+      },
+      "config_sha256": "716a0c9b5f114d26b15c382b9ffdb325ce4405eab1f912500c3218f1ed9f88e8",
+      "source_hashes": {
+        "metadata.json": "7e138ff0aec8f9be30c49fb19d9eac1e6746415a8f7ce83df63988627f569ace",
+        "log.jsonl": "b8e53a64c7fdb898b4d029ea0b944d71b799722b3d4f36180ed1eb724b090150",
+        "physics.jsonl": "0bd63c8c2dd82d60017f45e4bcc63ea0d22bcaee6b4b19eafbd4e72686d27b0e",
+        "result.json": "d8bab6b8144591a98eedf98460a68e2f5740b1fec0f6753031ad3aa02a0d5b42"
+      },
+      "solver": null,
+      "airsim": {
+        "upstream_commit": "13448700ec2b36d6aad7a4e0909bc9daf9d3d931",
+        "hashes": {
+          "AirLib/include/vehicles/multirotor/MultiRotorPhysicsBody.hpp": "57d1d44a4cc2fdf72c8cbbde2b295f9df52e91acdafc866806f7ebd96a3cf717",
+          "AirLib/include/vehicles/multirotor/api/MultirotorApiBase.hpp": "b41dbd10d8a473b57864b4881e2bbcaebbb399549f388d484f5da2182d63f027",
+          "AirLib/include/vehicles/multirotor/RotorActuator.hpp": "b6d6bab99aa48fa81d33707b20e3bdc7ad9b3d713dc9bdb3966f980f6c9057f6",
+          "AirLib/include/physics/FastPhysicsEngine.hpp": "7ea47deb57bf8d928e893c605131077bf276d67532ecd1b2ccfc5386f3be092d",
+          "Unreal/Environments/Blocks/Plugins/AirSim/Binaries/Linux/libUE4Editor-AirSim.so": "88c360b81842ab5547eecebbe5a1816e89bb254e8ebff94e2b479bbfd7b17030",
+          "preexisting_diff_sha256": "ecd04edc482b544a96f7f5760839a7b4ff1af8694a30ed4e8f76e9e85c142936"
+        }
+      },
+      "status": "passed",
+      "failure": null,
+      "original_metrics": {
+        "valid_samples": 1000,
+        "duration_s": 11.988255744,
+        "position_rms_m": 0.026106804725232264,
+        "position_max_m": 0.07254390516692551,
+        "axis_rms_m": [
+          0.025174413749844252,
+          0.006848143664894422,
+          0.0009576396284764876
+        ],
+        "initial_hover_rms_m": 3.95296694365453e-06,
+        "transfer_rms_m": 0.0004340608489393043,
+        "steady_hold_rms_m": 0.04050331796929939,
+        "transfer_settle_s": 0.000128000000000128,
+        "saturation_duration_s": 0.0,
+        "saturation_fraction": 0.0,
+        "allocation_residual_max": 1.825278877410471e-15,
+        "allocation_residual_axis_max": [
+          1.7763568394002505e-15,
+          3.008661028647275e-16,
+          3.969552144671498e-16,
+          2.600391148070702e-17
+        ],
+        "controller_s": {
+          "median": 0.00026223802706226707,
+          "p95": 0.00044033898157067595,
+          "max": 0.0008674710988998413
+        },
+        "allocation_s": {
+          "median": 2.4290464352816343e-05,
+          "p95": 4.8753927694633575e-05,
+          "max": 0.00011729099787771702
+        },
+        "rpc_step_s": {
+          "median": 0.014318166009616107,
+          "p95": 0.014517268596682698,
+          "max": 0.015474615036509931
+        },
+        "wall_loop_s": {
+          "median": 0.014863112475723028,
+          "p95": 0.015033582504838706,
+          "max": 0.01777016301639378
+        },
+        "wall_deadline_misses": 1000,
+        "fallback_count": 0,
+        "collision_samples": 0,
+        "recovery_s": 0.00019200000000019202,
+        "disturbance_interval_rms_m": 0.054977464573199755,
+        "attitude_rms_rad": 0.012898322023224999,
+        "rate_rms_rad_s": 0.059900106856850016,
+        "mean_normalized_squared_motor_command": 0.3529152468135123,
+        "constraint_violation_samples": 0,
+        "constraint_violation_duration_s": 0.0
+      },
+      "packed": "8b3df1d28528e64bbe8bf0a44dfff18e1a15a3809c7b032f33ead53df63fec63"
+    },
+    "i3_high_matched": {
+      "run_id": "i3_high_matched",
+      "method": "dob",
+      "seed": 0,
+      "controller": {
+        "enabled": true,
+        "bandwidth_rad_s": 30.0,
+        "force_bound_N": 2.0,
+        "nominal": {
+          "position_kp": [
+            4.0,
+            4.0,
+            5.0
+          ],
+          "velocity_kp": [
+            3.0,
+            3.0,
+            3.5
+          ],
+          "attitude_kp": [
+            0.6,
+            0.7,
+            0.35
+          ],
+          "rate_kp": [
+            0.12,
+            0.14,
+            0.1
+          ]
+        }
+      },
+      "task": {
+        "control_period": 0.012,
+        "initial_position": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "duration": 12.0,
+        "transfer_onset": 2.0,
+        "transfer_duration": 4.0,
+        "transfer_displacement": [
+          0.6,
+          0.4,
+          0.3
+        ],
+        "circle_onset": 2.0,
+        "circle_duration": 14.0,
+        "circle_radius": 0.5,
+        "circle_total_duration": 20.0,
+        "disturbance_onset": 7.0,
+        "disturbance_duration": 2.0,
+        "settle_tolerance": 0.1,
+        "settle_dwell": 1.0,
+        "abort_position_error": 3.0,
+        "abort_tilt_rad": 0.7,
+        "abort_speed": 4.0,
+        "hold_acceptance_rms_m": 0.1,
+        "wind_velocity_nwu_m_s": [
+          8.0,
+          -4.0,
+          0.0
+        ],
+        "controller_mass_factor": 1.1,
+        "controller_inertia_factor": 1.15,
+        "feedback": {
+          "delay_s": 0.024,
+          "noise_period": 0.012,
+          "position_std_m": 0.005,
+          "velocity_std_m_s": 0.01,
+          "attitude_std_rad": 0.001,
+          "rate_std_rad_s": 0.002
+        }
+      },
+      "software": {
+        "commit": "5a4db969899762e89a7b5e80f90c4eb6d29c9c1b",
+        "dirty": true,
+        "tracked_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "parameters": {
+        "mass": 1.0,
+        "J": [
+          [
+            0.006721187382936478,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.008040687069296837,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.014278875663876534
+          ]
+        ],
+        "gravity": 9.806650161743164,
+        "rotor_positions": [
+          [
+            0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            0.16086679697036743,
+            0.16086679697036743,
+            -0.02500000037252903
+          ],
+          [
+            -0.16086679697036743,
+            -0.16086679697036743,
+            -0.02500000037252903
+          ]
+        ],
+        "rotor_normals": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "rotor_directions": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "max_thrust": 4.179445266723633,
+        "max_torque": 0.05556217208504677,
+        "density_ratio": 0.9878649465530241,
+        "motor_time_constant": 0.004999999888241291,
+        "physics_dt": 0.003000064
+      },
+      "initial": {
+        "p": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "v": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "R": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "omega": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "timestamp_ns": 1797400075422124032,
+        "provenance": "AirSim paused direct ground truth at last physics timestamp"
+      },
+      "config_sha256": "716a0c9b5f114d26b15c382b9ffdb325ce4405eab1f912500c3218f1ed9f88e8",
+      "source_hashes": {
+        "metadata.json": "c70c4d8feb8b7f46c3218678174096b4bbe9b2a8832083aba03c78d7c830f165",
+        "log.jsonl": "704e1d8c285dea1471ca94b7169504400fd60de924dec981869339621971452b",
+        "physics.jsonl": "85251b74cf94df67a25257b77a4922c53a06a4b616a1a6e59296e30c75024205",
+        "result.json": "08ec573ed7757c1925c8b6c338f81da6571ddb79b98e047a4190c91336729a1e"
+      },
+      "solver": null,
+      "airsim": {
+        "upstream_commit": "13448700ec2b36d6aad7a4e0909bc9daf9d3d931",
+        "hashes": {
+          "AirLib/include/vehicles/multirotor/MultiRotorPhysicsBody.hpp": "57d1d44a4cc2fdf72c8cbbde2b295f9df52e91acdafc866806f7ebd96a3cf717",
+          "AirLib/include/vehicles/multirotor/api/MultirotorApiBase.hpp": "b41dbd10d8a473b57864b4881e2bbcaebbb399549f388d484f5da2182d63f027",
+          "AirLib/include/vehicles/multirotor/RotorActuator.hpp": "b6d6bab99aa48fa81d33707b20e3bdc7ad9b3d713dc9bdb3966f980f6c9057f6",
+          "AirLib/include/physics/FastPhysicsEngine.hpp": "7ea47deb57bf8d928e893c605131077bf276d67532ecd1b2ccfc5386f3be092d",
+          "Unreal/Environments/Blocks/Plugins/AirSim/Binaries/Linux/libUE4Editor-AirSim.so": "88c360b81842ab5547eecebbe5a1816e89bb254e8ebff94e2b479bbfd7b17030",
+          "preexisting_diff_sha256": "ecd04edc482b544a96f7f5760839a7b4ff1af8694a30ed4e8f76e9e85c142936"
+        }
+      },
+      "status": "passed",
+      "failure": null,
+      "original_metrics": {
+        "valid_samples": 1000,
+        "duration_s": 11.988255744,
+        "position_rms_m": 0.026106137716629087,
+        "position_max_m": 0.07254174507156078,
+        "axis_rms_m": [
+          0.025173775391750967,
+          0.006847943266249763,
+          0.0009576701036900771
+        ],
+        "initial_hover_rms_m": 0.0,
+        "transfer_rms_m": 0.00043452765079725293,
+        "steady_hold_rms_m": 0.04050227886985004,
+        "transfer_settle_s": 0.000128000000000128,
+        "saturation_duration_s": 0.0,
+        "saturation_fraction": 0.0,
+        "allocation_residual_max": 1.81762180264202e-15,
+        "allocation_residual_axis_max": [
+          1.7763568394002505e-15,
+          3.767399261479787e-16,
+          2.480654570646834e-16,
+          2.8455674816314194e-17
+        ],
+        "controller_s": {
+          "median": 0.00023704301565885544,
+          "p95": 0.00035409750416874884,
+          "max": 0.0007421589689329267
+        },
+        "allocation_s": {
+          "median": 2.2485037334263325e-05,
+          "p95": 3.497150028124451e-05,
+          "max": 0.0001092919846996665
+        },
+        "rpc_step_s": {
+          "median": 0.014377332001458853,
+          "p95": 0.014526096580084413,
+          "max": 0.01571620802860707
+        },
+        "wall_loop_s": {
+          "median": 0.014875907509122044,
+          "p95": 0.014979113970184699,
+          "max": 0.045678236056119204
+        },
+        "wall_deadline_misses": 1000,
+        "fallback_count": 0,
+        "collision_samples": 0,
+        "recovery_s": 0.00019200000000019202,
+        "disturbance_interval_rms_m": 0.05497671578978402,
+        "attitude_rms_rad": 0.012896914177961537,
+        "rate_rms_rad_s": 0.059891231338562466,
+        "mean_normalized_squared_motor_command": 0.35291535775718536,
+        "constraint_violation_samples": 0,
+        "constraint_violation_duration_s": 0.0
+      },
+      "packed": "13bfc8957a0b058dd481b1d38db59d6c4313517d77d7bc5b45e7415e58b043ff"
     },
     "ii1_drag_0": {
       "run_id": "ii1_drag_0",

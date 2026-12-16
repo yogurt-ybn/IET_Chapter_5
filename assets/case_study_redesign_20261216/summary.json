@@ -132,6 +132,39 @@
       "peak_pitch_deg": 14.37340256589429,
       "peak_pitch_moment_Nm": 0.08382739008230354
     },
+    "i1_pid_matched": {
+      "status": "passed",
+      "failure": null,
+      "aborted": false,
+      "observed_end_s": 7.992170496000001,
+      "rms_m": 0.13834005886779013,
+      "observed_rms_m": 0.09624044609560854,
+      "max_m": 0.21983650490023196,
+      "tilt_deg": 14.371992000661171,
+      "peak_speed": 2.0822756276933623,
+      "peak_ref_speed": 1.8929553859112194,
+      "max_vx": 2.081754446029663,
+      "saturation_fraction": 0.0,
+      "backup_fraction": 0.0,
+      "mean_abs_pwm_change": 0.000889133700781604,
+      "controller_ms": {
+        "median": 0.06355100777000189,
+        "p95": 0.14905397547408933,
+        "max": 0.21657301113009453
+      },
+      "solve_ms": null,
+      "controller_solve_ticks_ms": null,
+      "status_counts": {},
+      "backup_solves": 0,
+      "n_solves": 0,
+      "control_intervals_us": {
+        "12000": 666
+      },
+      "rise_s": 0.9360199680000003,
+      "overshoot_m": 0.21767163276672363,
+      "peak_pitch_deg": 14.371969976906488,
+      "peak_pitch_moment_Nm": 0.0838410964042491
+    },
     "i2_fast_geometric_0": {
       "status": "passed",
       "failure": null,
@@ -306,6 +339,209 @@
         "12000": 874
       }
     },
+    "i2_slow_geometric_0": {
+      "status": "passed",
+      "failure": null,
+      "aborted": false,
+      "observed_end_s": 18.144387072,
+      "rms_m": 0.004717763362310534,
+      "observed_rms_m": 0.004453827380065263,
+      "max_m": 0.008808498719703807,
+      "tilt_deg": 11.376148241803444,
+      "peak_speed": 2.1117840154534866,
+      "peak_ref_speed": 2.1162329032728078,
+      "max_vx": 1.465476155281067,
+      "saturation_fraction": 0.0,
+      "backup_fraction": 0.0,
+      "mean_abs_pwm_change": 0.00027461017763372707,
+      "controller_ms": {
+        "median": 0.23006298579275608,
+        "p95": 0.4148469772189848,
+        "max": 3.3991209929808974
+      },
+      "solve_ms": null,
+      "controller_solve_ticks_ms": null,
+      "status_counts": {},
+      "backup_solves": 0,
+      "n_solves": 0,
+      "control_intervals_us": {
+        "12000": 1512
+      }
+    },
+    "i2_slow_geometric_1": {
+      "status": "passed",
+      "failure": null,
+      "aborted": false,
+      "observed_end_s": 18.144387072,
+      "rms_m": 0.004717763362310534,
+      "observed_rms_m": 0.004453827380065263,
+      "max_m": 0.008808498719703807,
+      "tilt_deg": 11.376148241803444,
+      "peak_speed": 2.1117840154534866,
+      "peak_ref_speed": 2.1162329032728078,
+      "max_vx": 1.465476155281067,
+      "saturation_fraction": 0.0,
+      "backup_fraction": 0.0,
+      "mean_abs_pwm_change": 0.00027461017763372707,
+      "controller_ms": {
+        "median": 0.2266529481858015,
+        "p95": 0.4181429743766784,
+        "max": 0.8957209065556526
+      },
+      "solve_ms": null,
+      "controller_solve_ticks_ms": null,
+      "status_counts": {},
+      "backup_solves": 0,
+      "n_solves": 0,
+      "control_intervals_us": {
+        "12000": 1512
+      }
+    },
+    "i2_slow_lqr_0": {
+      "status": "passed",
+      "failure": null,
+      "aborted": false,
+      "observed_end_s": 18.144387072,
+      "rms_m": 0.09002221478921454,
+      "observed_rms_m": 0.08491593240131053,
+      "max_m": 0.1607038685642595,
+      "tilt_deg": 11.538714615265993,
+      "peak_speed": 2.186498132524651,
+      "peak_ref_speed": 2.1162329032728078,
+      "max_vx": 1.5473356246948242,
+      "saturation_fraction": 0.0,
+      "backup_fraction": 0.0,
+      "mean_abs_pwm_change": 0.00027719175595050064,
+      "controller_ms": {
+        "median": 0.0946209765970707,
+        "p95": 0.17313600983470673,
+        "max": 0.3534939605742693
+      },
+      "solve_ms": null,
+      "controller_solve_ticks_ms": null,
+      "status_counts": {},
+      "backup_solves": 0,
+      "n_solves": 0,
+      "control_intervals_us": {
+        "12000": 1512
+      }
+    },
+    "i2_slow_lqr_1": {
+      "status": "passed",
+      "failure": null,
+      "aborted": false,
+      "observed_end_s": 18.144387072,
+      "rms_m": 0.09002221478921454,
+      "observed_rms_m": 0.08491593240131053,
+      "max_m": 0.1607038685642595,
+      "tilt_deg": 11.538714615265993,
+      "peak_speed": 2.186498132524651,
+      "peak_ref_speed": 2.1162329032728078,
+      "max_vx": 1.5473356246948242,
+      "saturation_fraction": 0.0,
+      "backup_fraction": 0.0,
+      "mean_abs_pwm_change": 0.00027719175595050064,
+      "controller_ms": {
+        "median": 0.09204109665006399,
+        "p95": 0.1567280618473886,
+        "max": 0.6272669415920973
+      },
+      "solve_ms": null,
+      "controller_solve_ticks_ms": null,
+      "status_counts": {},
+      "backup_solves": 0,
+      "n_solves": 0,
+      "control_intervals_us": {
+        "12000": 1512
+      }
+    },
+    "i2_slow_pid_0": {
+      "status": "passed",
+      "failure": null,
+      "aborted": false,
+      "observed_end_s": 18.144387072,
+      "rms_m": 0.06204660452870872,
+      "observed_rms_m": 0.058952792017356793,
+      "max_m": 0.13043581683884836,
+      "tilt_deg": 14.186722319063366,
+      "peak_speed": 2.1918716711636845,
+      "peak_ref_speed": 2.1162329032728078,
+      "max_vx": 1.469872236251831,
+      "saturation_fraction": 0.0,
+      "backup_fraction": 0.0,
+      "mean_abs_pwm_change": 0.006639202619269283,
+      "controller_ms": {
+        "median": 0.061870901845395565,
+        "p95": 0.15633942093700165,
+        "max": 0.4983560647815466
+      },
+      "solve_ms": null,
+      "controller_solve_ticks_ms": null,
+      "status_counts": {},
+      "backup_solves": 0,
+      "n_solves": 0,
+      "control_intervals_us": {
+        "12000": 1512
+      }
+    },
+    "i2_slow_pid_1": {
+      "status": "passed",
+      "failure": null,
+      "aborted": false,
+      "observed_end_s": 18.144387072,
+      "rms_m": 0.06204150961531929,
+      "observed_rms_m": 0.05894800415941717,
+      "max_m": 0.13044919103569252,
+      "tilt_deg": 14.186858873181594,
+      "peak_speed": 2.191830782180924,
+      "peak_ref_speed": 2.1162329032728078,
+      "max_vx": 1.4698615074157715,
+      "saturation_fraction": 0.0,
+      "backup_fraction": 0.0,
+      "mean_abs_pwm_change": 0.006639784973292724,
+      "controller_ms": {
+        "median": 0.06029102951288223,
+        "p95": 0.1509719993919134,
+        "max": 0.8801409276202321
+      },
+      "solve_ms": null,
+      "controller_solve_ticks_ms": null,
+      "status_counts": {},
+      "backup_solves": 0,
+      "n_solves": 0,
+      "control_intervals_us": {
+        "12000": 1512
+      }
+    },
+    "i2_slow_pid_matched": {
+      "status": "passed",
+      "failure": null,
+      "aborted": false,
+      "observed_end_s": 18.144387072,
+      "rms_m": 0.06204150961531929,
+      "observed_rms_m": 0.05894800415941717,
+      "max_m": 0.13044919103569252,
+      "tilt_deg": 14.186858873181594,
+      "peak_speed": 2.191830782180924,
+      "peak_ref_speed": 2.1162329032728078,
+      "max_vx": 1.4698615074157715,
+      "saturation_fraction": 0.0,
+      "backup_fraction": 0.0,
+      "mean_abs_pwm_change": 0.006639784973292724,
+      "controller_ms": {
+        "median": 0.061281025409698486,
+        "p95": 0.1487653935328125,
+        "max": 0.3385239979252219
+      },
+      "solve_ms": null,
+      "controller_solve_ticks_ms": null,
+      "status_counts": {},
+      "backup_solves": 0,
+      "n_solves": 0,
+      "control_intervals_us": {
+        "12000": 1512
+      }
+    },
     "i3_base": {
       "status": "passed",
       "failure": null,
@@ -339,6 +575,72 @@
       "t90_s": 0.5211604480000007,
       "max_step_pwm": 0.001440597755491435,
       "wind_rms_m": 0.05852899136454297
+    },
+    "i3_high": {
+      "status": "passed",
+      "failure": null,
+      "aborted": false,
+      "observed_end_s": 11.988255744,
+      "rms_m": 0.0004340608489393043,
+      "observed_rms_m": 0.026106804725232264,
+      "max_m": 0.07254390516692551,
+      "tilt_deg": 2.9805825371483126,
+      "peak_speed": 0.48132421961769584,
+      "peak_ref_speed": 0.48050604383329354,
+      "max_vx": 0.36934882402420044,
+      "saturation_fraction": 0.0,
+      "backup_fraction": 0.0,
+      "mean_abs_pwm_change": 8.539360337785961e-05,
+      "controller_ms": {
+        "median": 0.26223802706226707,
+        "p95": 0.4403389815706759,
+        "max": 0.8674710988998413
+      },
+      "solve_ms": null,
+      "controller_solve_ticks_ms": null,
+      "status_counts": {},
+      "backup_solves": 0,
+      "n_solves": 0,
+      "control_intervals_us": {
+        "12000": 999
+      },
+      "wind_max_m": 0.07254390516692551,
+      "t90_s": 0.10415155200000026,
+      "max_step_pwm": 0.003972097483572523,
+      "wind_rms_m": 0.05222664795044114
+    },
+    "i3_high_matched": {
+      "status": "passed",
+      "failure": null,
+      "aborted": false,
+      "observed_end_s": 11.988255744,
+      "rms_m": 0.00043452765079725293,
+      "observed_rms_m": 0.026106137716629087,
+      "max_m": 0.07254174507156078,
+      "tilt_deg": 2.980641888374744,
+      "peak_speed": 0.48132822505911416,
+      "peak_ref_speed": 0.48050604383329354,
+      "max_vx": 0.3693525195121765,
+      "saturation_fraction": 0.0,
+      "backup_fraction": 0.0,
+      "mean_abs_pwm_change": 8.531501524293602e-05,
+      "controller_ms": {
+        "median": 0.23704301565885544,
+        "p95": 0.35409750416874886,
+        "max": 0.7421589689329267
+      },
+      "solve_ms": null,
+      "controller_solve_ticks_ms": null,
+      "status_counts": {},
+      "backup_solves": 0,
+      "n_solves": 0,
+      "control_intervals_us": {
+        "12000": 999
+      },
+      "wind_max_m": 0.07254174507156078,
+      "t90_s": 0.10415155200000026,
+      "max_step_pwm": 0.003971585585595183,
+      "wind_rms_m": 0.052225329037674045
     },
     "i3_off": {
       "status": "passed",
