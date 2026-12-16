@@ -1,0 +1,15 @@
+{
+  "implementation": "2f2af30cf030aaab0e75fbf824c708a1e6403a31",
+  "packaging_base": "5a4db969899762e89a7b5e80f90c4eb6d29c9c1b",
+  "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+  "platform": "Linux",
+  "cpu": "AMD Ryzen 7 9700X 8-Core Processor",
+  "torch": "2.14.0+cu130",
+  "libraries": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.7",
+    "casadi": "3.7.2",
+    "osqp": "1.0.5"
+  }
+}
