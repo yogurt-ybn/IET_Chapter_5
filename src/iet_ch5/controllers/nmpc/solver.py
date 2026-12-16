@@ -48,7 +48,9 @@ def create_solver(config, parameters, x0):
     residual_config = config.get('residual', {})
     if residual_config.get('enabled'):
         from ...learning.gp import ForceGP
-        residual = ForceGP.load(residual_config['model_path'], residual_config['model_sha256'])
+        from .drag import Drag
+        loader = Drag if residual_config.get('kind') == 'drag' else ForceGP
+        residual = loader.load(residual_config['model_path'], residual_config['model_sha256'])
         if abs(residual.document['context']['nominal_mass_kg']-parameters.mass) > 1e-9:
             raise ValueError('Residual model was trained for a different nominal controller mass')
         # A changed GP implementation must never reuse stale generated dynamics.
@@ -97,6 +99,6 @@ def create_solver(config, parameters, x0):
                   'stability_claim': 'none; finite horizon least-squares terminal cost'}
     provenance['learned_force_residual'] = {'enabled': residual is not None,
         'model_sha256': residual_config.get('model_sha256'),
-        'semantics': 'frozen body force posterior mean inside translation dynamics; no chance constraints'}
+        'semantics': 'frozen body force estimate inside translation dynamics; no chance constraints'}
     (cache/'build_receipt.json').write_text(dump(provenance)+'\n')
     return solver, provenance

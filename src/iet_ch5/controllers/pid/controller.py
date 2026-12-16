@@ -32,6 +32,7 @@ class PID:
             self.outer_elapsed = 0.
             vd = reference.v + np.array(c["position_kp"]) * (reference.p - state.p)
             vd = np.clip(vd, -c["velocity_limit"], c["velocity_limit"])
+            self.velocity_command = vd.copy()
             ev = vd - state.v
             if not self.allocation_saturated:
                 self.velocity_integral += ev * h
@@ -62,7 +63,7 @@ class PID:
         angular_acc = np.array(c["rate_kp"]) * ew + np.array(c["rate_ki"]) * self.rate_integral
         tau = self.p.J @ angular_acc + np.cross(state.omega, self.p.J @ state.omega)
         return WrenchCommand(max(0., self.force @ state.R[:, 2]), tau), {
-            "attitude_error": eR, "rate_error": ew, "desired_R": self.Rd,
+            "velocity_command": self.velocity_command, "attitude_error": eR, "rate_error": ew, "desired_R": self.Rd,
             "rate_target_body": rate_target,
             "velocity_integral": self.velocity_integral.copy(),
             "rate_integral": self.rate_integral.copy(), "outer_period": c["outer_period"]}
